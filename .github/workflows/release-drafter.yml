@@ -18,6 +18,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Update draft release
-        uses: release-drafter/release-drafter@72967cdc98ddd3160f1fc3dff619de365e137dd0
+        uses: release-drafter/release-drafter@219950ee989b0cc9e6515de35a006bb6686309b7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
